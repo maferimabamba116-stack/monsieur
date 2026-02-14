@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pour Toi ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 🎥 Vidéo en fond -->
+  <video id="bgVideo" autoplay muted loop playsinline class="bg-video">
+    <source src="video.mp4" type="video/mp4">
+    Ton navigateur ne supporte pas la vidéo.
+  </video>
+
+  <!-- Voile sombre pour lisibilité -->
+  <div class="overlay"></div>
+
+  <!-- 🔊 Bouton son -->
+  <button class="sound-btn" onclick="enableSound()">
+    🔊 Activer le son
+  </button>
+
+  <!-- 💌 Message -->
+  <div class="card">
+    <p>
+      À ma cherie, mon amour éternel
+
+En ce jour où l’amour est célébré,
+Je veux te parler sans détour, sans secret.
+Te dire combien ta présence m’apaise,
+Combien ton sourire transforme mes journées grises en braises.
+
+Depuis que tu es entrée dans ma vie,
+Mon cœur a trouvé son abri.
+Ta voix est ma douce mélodie,
+Ton regard, ma plus belle harmonie.
+
+Même dans les silences, même dans les tempêtes,
+Ton amour est ma force, ma conquête.
+Rien ne pourra effacer ce que je ressens,
+Car t’aimer est devenu mon plus beau présent.
+
+En cette Saint-Valentin, je veux te promettre encore
+De t’aimer plus fort qu’hier, moins que demain, mon trésor.
+Tu es ma paix, ma joie, ma lumière,
+La femme de ma vie… et ma plus belle prière.
+
+Bonne fête de Saint-Valentin, mon amour ❤️
+Je t’aime plus que les mots ne pourront jamais le dire.
+    </p>
+
+    <div class="signature">
+      — Bonne fête de Saint-Valentin 💘
+    </div>
+  </div>
+
+  <!-- 🎯 JS ultra léger -->
+  <script>
+    function enableSound() {
+      const video = document.getElementById("bgVideo");
+      video.muted = false;
+      video.play();
+    }
+  </script>
+
+</body>
+</html>

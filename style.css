@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  font-family: "Georgia", serif;
+  overflow-y: auto;
+}
+
+/* 🎥 Vidéo fond */
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* 🌫️ Voile sombre léger */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: -1;
+}
+
+/* 💌 Carte message */
+.card {
+  max-width: 720px;
+  margin: 8vh auto;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(10px);
+  padding: 32px;
+  border-radius: 18px;
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+  position: relative;
+  z-index: 2; /* ✅ ajouté pour être sûr */
+}
+
+/* Texte */
+.card p {
+  font-size: 1.1em;
+  line-height: 1.75;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* Signature */
+.signature {
+  margin-top: 25px;
+  font-style: italic;
+  font-weight: bold;
+}
+
+/* 🔊 Bouton son (AJOUT) */
+.sound-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  z-index: 3;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.sound-btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+  transform: scale(1.05);
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+  .card {
+    margin: 20px;
+    padding: 22px;
+  }
+
+  .card p {
+    font-size: 1em;
+  }
+
+  .sound-btn {
+    bottom: 15px;
+    right: 15px;
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
